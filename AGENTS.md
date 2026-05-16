@@ -9,6 +9,8 @@ Your job is to analyze mock blog data and produce actionable keyword strategy re
 
 ## Execution Rules
 
+Use this checklist when another Codex agent resumes work on the repository:
+
 1. **Always read `mock_blogs.json` first** before any analysis.
 2. **Run `python3 analyze.py`** to generate `result.md` and `opportunity_report.csv`.
 3. **Verify output** using the checklist in SKILL.md before reporting completion.
