@@ -113,13 +113,13 @@ def ascii_bar(value, max_value, width=20):
 
 # ── 마크다운 렌더링 ──────────────────────────────────────────────────────────
 
-def render_md(results, today):
+def render_md(results, today, dataset_version):
     lines = []
 
     lines += [
         f"# 네이버 블로그 키워드 경쟁 분석 리포트",
         f"",
-        f"분석일: {today} | 키워드 수: {len(results)} | 키워드당 블로그: 5개",
+        f"분석일: {today} | 데이터셋: v{dataset_version} | 키워드 수: {len(results)} | 키워드당 블로그: 5개",
         f"",
         f"> 이 리포트는 **mock data** 기반입니다. 실제 네이버 검색 데이터가 아닙니다.",
         f"",
@@ -229,9 +229,9 @@ def render_md(results, today):
 
 # ── CSV 출력 ──────────────────────────────────────────────────────────────────
 
-def write_csv(results, path="opportunity_report.csv"):
+def write_csv(results, dataset_version, path="opportunity_report.csv"):
     fieldnames = [
-        "키워드", "평균조회수", "참여율(%)", "경쟁강도",
+        "데이터셋버전", "키워드", "평균조회수", "참여율(%)", "경쟁강도",
         "트렌드", "성장률(%)", "기회점수", "추천롱테일", "콘텐츠갭"
     ]
     with open(path, "w", encoding="utf-8-sig", newline="") as f:
@@ -239,6 +239,7 @@ def write_csv(results, path="opportunity_report.csv"):
         writer.writeheader()
         for r in results:
             writer.writerow({
+                "데이터셋버전": dataset_version,
                 "키워드": r["keyword"],
                 "평균조회수": r["avg_views"],
                 "참여율(%)": r["engagement_rate"],
@@ -254,6 +255,7 @@ def write_csv(results, path="opportunity_report.csv"):
 
 def main():
     data = load_data()
+    dataset_version = data.get("dataset_version", "1.0")
     kw_data_list = data["keywords"]
 
     # 1차 패스: 집계 지표 계산
@@ -291,12 +293,12 @@ def main():
         })
 
     today = datetime.today().strftime("%Y-%m-%d")
-    md = render_md(results, today)
+    md = render_md(results, today, dataset_version)
 
     with open("result.md", "w", encoding="utf-8") as f:
         f.write(md)
 
-    write_csv(results)
+    write_csv(results, dataset_version)
 
     print("✅ result.md 생성 완료")
     print("✅ opportunity_report.csv 생성 완료")
