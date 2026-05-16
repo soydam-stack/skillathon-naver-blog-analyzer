@@ -1,0 +1,126 @@
+{
+  "generated_at": "2025-05-16",
+  "note": "This is mock data for Skillathon demonstration. Not real Naver blog data.",
+  "keywords": [
+    {
+      "keyword": "강남 맛집",
+      "blogs": [
+        {
+          "title": "강남역 근처 숨은 맛집 TOP 5",
+          "url": "https://blog.naver.com/mock001/1001",
+          "views": 4200,
+          "date": "2025-04-10",
+          "tags": ["강남", "맛집", "강남역", "점심", "회식"]
+        },
+        {
+          "title": "강남 데이트 맛집 추천 모음",
+          "url": "https://blog.naver.com/mock002/1002",
+          "views": 3100,
+          "date": "2025-03-22",
+          "tags": ["강남", "데이트", "맛집", "분위기"]
+        },
+        {
+          "title": "강남 맛집 지도 완벽 정리",
+          "url": "https://blog.naver.com/mock003/1003",
+          "views": 1800,
+          "date": "2025-02-15",
+          "tags": ["강남", "맛집", "지도", "추천"]
+        },
+        {
+          "title": "강남 점심 맛집 직장인 추천",
+          "url": "https://blog.naver.com/mock004/1004",
+          "views": 950,
+          "date": "2025-01-30",
+          "tags": ["강남", "점심", "직장인", "한식"]
+        },
+        {
+          "title": "강남 저녁 맛집 예약 꿀팁",
+          "url": "https://blog.naver.com/mock005/1005",
+          "views": 700,
+          "date": "2024-12-20",
+          "tags": ["강남", "저녁", "예약", "양식"]
+        }
+      ]
+    },
+    {
+      "keyword": "홍대 카페",
+      "blogs": [
+        {
+          "title": "홍대 감성 카페 인스타 핫플",
+          "url": "https://blog.naver.com/mock006/1006",
+          "views": 3800,
+          "date": "2025-04-05",
+          "tags": ["홍대", "카페", "감성", "인스타"]
+        },
+        {
+          "title": "홍대 데이트 카페 TOP 10",
+          "url": "https://blog.naver.com/mock007/1007",
+          "views": 2200,
+          "date": "2025-03-10",
+          "tags": ["홍대", "카페", "데이트", "분위기"]
+        },
+        {
+          "title": "홍대 작업하기 좋은 카페 추천",
+          "url": "https://blog.naver.com/mock008/1008",
+          "views": 980,
+          "date": "2025-02-01",
+          "tags": ["홍대", "카페", "작업", "노트북"]
+        },
+        {
+          "title": "홍대 애완동물 동반 카페",
+          "url": "https://blog.naver.com/mock009/1009",
+          "views": 760,
+          "date": "2025-01-15",
+          "tags": ["홍대", "카페", "반려동물", "강아지"]
+        },
+        {
+          "title": "홍대 카페 주차 가능한 곳",
+          "url": "https://blog.naver.com/mock010/1010",
+          "views": 420,
+          "date": "2024-11-20",
+          "tags": ["홍대", "카페", "주차", "넓은"]
+        }
+      ]
+    },
+    {
+      "keyword": "성수 브런치",
+      "blogs": [
+        {
+          "title": "성수동 브런치 카페 주말 추천",
+          "url": "https://blog.naver.com/mock011/1011",
+          "views": 1600,
+          "date": "2025-04-12",
+          "tags": ["성수", "브런치", "주말", "카페"]
+        },
+        {
+          "title": "성수 브런치 가성비 맛집",
+          "url": "https://blog.naver.com/mock012/1012",
+          "views": 1100,
+          "date": "2025-03-18",
+          "tags": ["성수", "브런치", "가성비", "에그"]
+        },
+        {
+          "title": "성수동 힙한 브런치 플레이스",
+          "url": "https://blog.naver.com/mock013/1013",
+          "views": 870,
+          "date": "2025-02-28",
+          "tags": ["성수", "브런치", "힙", "트렌디"]
+        },
+        {
+          "title": "성수 브런치 웨이팅 없는 곳",
+          "url": "https://blog.naver.com/mock014/1014",
+          "views": 650,
+          "date": "2025-01-20",
+          "tags": ["성수", "브런치", "웨이팅", "빠른"]
+        },
+        {
+          "title": "성수 브런치 혼밥 가능한 카페",
+          "url": "https://blog.naver.com/mock015/1015",
+          "views": 430,
+          "date": "2024-12-10",
+          "tags": ["성수", "브런치", "혼밥", "1인"]
+        }
+      ]
+    }
+  ]
+}
