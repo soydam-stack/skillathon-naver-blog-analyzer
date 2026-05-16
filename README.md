@@ -4,6 +4,28 @@
 
 마케터가 네이버 블로그 콘텐츠 전략을 수립할 때, **어떤 키워드를 먼저 공략해야 하는지** 판단하기 어렵습니다. 이 Codex Skill은 mock 블로그 데이터를 분석하여 경쟁 강도·트렌드·참여율을 종합한 **기회 점수(Opportunity Score)** 를 산출하고, 콘텐츠 갭과 롱테일 키워드까지 추천합니다.
 
+## Skillathon 제출 요약
+
+이 저장소는 **네이버 블로그 키워드 전략 수립을 자동화하는 Codex Skill 제출물**입니다.
+외부 API나 로그인 없이 실행되도록 mock data를 사용하지만, 실제 마케팅 실무 흐름에 맞춰
+키워드 우선순위 선정 → 콘텐츠 갭 탐색 → 롱테일 키워드 추천 → 실행 리포트 생성까지 한 번에 처리합니다.
+
+| 항목 | 내용 |
+|------|------|
+| Skill 이름 | `naver-blog-keyword-analyzer` |
+| 입력 | `mock_blogs.json` |
+| 실행 | `python3 analyze.py` |
+| 출력 | `result.md`, `opportunity_report.csv` |
+| 핵심 가치 | 블로그 키워드의 진입 우선순위를 점수화하고 바로 실행 가능한 콘텐츠 방향을 제안 |
+
+## 핵심 기능
+
+- **Opportunity Score**: 경쟁 강도, 평균 조회수, 트렌드 성장률을 조합해 100점 만점으로 우선순위 산출
+- **Content Gap Analysis**: 리뷰형, 추천형, 비교형, 가이드형 등 콘텐츠 포맷별 빈틈 탐지
+- **Longtail Recommendation**: 태그 빈도를 기반으로 세부 키워드 조합 추천
+- **Engagement Signal**: 좋아요와 댓글을 반영해 단순 조회수보다 실질 반응을 함께 확인
+- **Dual Output**: 사람이 읽기 좋은 `result.md`와 스프레드시트용 `opportunity_report.csv`를 동시에 생성
+
 ## 문제 정의
 
 | 문제 | 해결 |
