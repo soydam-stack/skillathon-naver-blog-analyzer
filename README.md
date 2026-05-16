@@ -1,78 +1,123 @@
 # 네이버 블로그 키워드 경쟁 분석기
 
-마케터가 네이버 블로그 콘텐츠 전략을 세울 때, 어떤 키워드를 공략할지
-빠르게 판단할 수 있도록 mock 블로그 데이터를 분석해 경쟁 강도와
-추천 키워드, 기회 점수, 트렌드, 콘텐츠 실행 아이디어를 출력하는 Codex Skill입니다.
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Mock Data](https://img.shields.io/badge/data-mock%20only-orange)
+
+마케터가 네이버 블로그 콘텐츠 전략을 수립할 때, **어떤 키워드를 먼저 공략해야 하는지** 판단하기 어렵습니다. 이 Codex Skill은 mock 블로그 데이터를 분석하여 경쟁 강도·트렌드·참여율을 종합한 **기회 점수(Opportunity Score)** 를 산출하고, 콘텐츠 갭과 롱테일 키워드까지 추천합니다.
 
 ## 문제 정의
 
-키워드마다 상위 블로그의 조회수와 태그 패턴이 다릅니다.
-경쟁이 낮고 조회수가 높으며 최근 관심도가 상승하는 키워드를 찾는 반복 작업을 자동화합니다.
+| 문제 | 해결 |
+|------|------|
+| 키워드마다 경쟁 강도가 달라 진입 우선순위 판단이 어렵다 | 경쟁 강도 3단계 자동 분류 (🟢/🟡/🔴) |
+| 트렌드 상승 중인 키워드를 놓치기 쉽다 | 월별 검색 관심도 기반 성장률 계산 |
+| 대형 키워드는 막혀도 롱테일 기회가 있다 | 태그 빈도 분석으로 롱테일 키워드 자동 추천 |
+| 경쟁사가 안 다룬 콘텐츠 각도를 찾기 힘들다 | 콘텐츠 갭 분석 (포맷 유형별 공백 탐지) |
 
-**대상 사용자**: 광고/마케팅 담당자, 네이버 블로그 콘텐츠 운영자
+**대상 사용자**: 네이버 블로그 콘텐츠 마케터, 자영업자, 퍼포먼스 마케터
+
+## 아키텍처
+
+```
+mock_blogs.json
+      │
+      ▼
+  analyze.py
+  ├── calc_competition()      경쟁 강도 (평균 조회수 3분위 비교)
+  ├── calc_trend()            트렌드 (월별 검색 관심도 성장률)
+  ├── calc_engagement_rate()  참여율 (좋아요+댓글 / 조회수)
+  ├── calc_opportunity_score() 기회 점수 (경쟁40 + 수요35 + 트렌드25)
+  ├── suggest_longtail()      롱테일 키워드 추천 (태그 빈도 분석)
+  ├── find_content_gap()      콘텐츠 갭 (포맷 유형 공백 탐지)
+  └── suggest_angle()         콘텐츠 각도 제안
+      │
+      ├── result.md           마크다운 전략 리포트
+      └── opportunity_report.csv  스프레드시트용 CSV
+```
 
 ## 실행 방법
 
-Python 3.8 이상이 필요합니다. 외부 패키지 설치 불필요.
+Python 3.8 이상, 외부 패키지 설치 없음.
 
 ```bash
-# 1. 저장소 클론
-git clone <repo-url>
+git clone https://github.com/soydam-stack/skillathon-naver-blog-analyzer
 cd skillathon-naver-blog-analyzer
-
-# 2. 분석 실행
 python3 analyze.py
-
-# 3. 결과 확인
-cat result.md
 ```
 
-## 결과물
+## 출력 예시
 
-`result.md`와 `opportunity_report.csv`가 생성됩니다.
+```
+✅ result.md 생성 완료
+✅ opportunity_report.csv 생성 완료
 
-1. **키워드 비교표** — 키워드별 블로그 수, 평균 조회수, 경쟁 강도, 트렌드, 기회 점수, 주요 태그
-2. **추천 키워드 Top 5** — 경쟁 낮고 조회수 높은 순으로 추천 이유와 함께 제시
-3. **콘텐츠 실행 아이디어** — 상위 키워드별 권장 콘텐츠 각도 제안
-4. **CSV 리포트** — 스프레드시트에서 바로 볼 수 있는 `opportunity_report.csv`
+키워드 5개 분석 완료
+  강남 맛집       기회 점수: 98점  🟢 낮음
+  홍대 카페       기회 점수: 88점  🟢 낮음
+  잠실 전시회     기회 점수: 63점  🟡 보통
+  성수 브런치     기회 점수: 60점  🟡 보통
+  망원 소품샵     기회 점수: 34점  🔴 높음
+```
+
+`result.md` 내용:
+
+```markdown
+## 📊 키워드 비교표
+| 키워드 | 평균 조회수 | 참여율 | 경쟁 강도 | 트렌드 | 기회 점수 |
+| 강남 맛집 | 2,150 | 8.2% | 🟢 낮음 | ↗ 상승 | 98 |
+...
+
+## 기회 점수 시각화
+강남 맛집    ████████████████████ 98점
+홍대 카페    ██████████████████░░ 88점
+...
+```
 
 ## 검증 결과
 
 ```bash
-python3 analyze.py
-# → result.md 생성 완료
-# → opportunity_report.csv 생성 완료
-
 python3 - << 'EOF'
 content = open("result.md").read()
-assert "추천 키워드" in content
+assert "📊 키워드 비교표" in content
 assert "기회 점수" in content
-assert "콘텐츠 실행 아이디어" in content
+assert "롱테일" in content or "longtail" in content.lower()
+assert "콘텐츠 갭" in content
 assert "🟢" in content or "🟡" in content or "🔴" in content
 print("검증 통과 ✅")
 EOF
-# → 검증 통과 ✅
 ```
 
 ## 파일 구조
 
-| 파일 | 역할 |
-|------|------|
-| `SKILL.md` | Codex 재실행 절차와 guardrails |
-| `mock_blogs.json` | 샘플 입력 데이터 (5 키워드 × 5 블로그, 월별 관심도 포함) |
-| `analyze.py` | 분석 스크립트 |
-| `result.md` | 예시 출력 결과물 |
-| `opportunity_report.csv` | 기회 점수 기반 CSV 리포트 |
-| `references/` | 스키마, 프롬프트 예시, 트러블슈팅 |
+```
+skillathon-naver-blog-analyzer/
+├── AGENTS.md                  Codex 에이전트 실행 규칙
+├── SKILL.md                   반복 실행 절차 및 guardrails
+├── mock_blogs.json            샘플 입력 (5 키워드 × 5 블로그)
+├── analyze.py                 분석 스크립트 (의존성 없음)
+├── result.md                  예시 출력 — 마크다운 전략 리포트
+├── opportunity_report.csv     예시 출력 — 스프레드시트용 CSV
+└── references/
+    ├── data-schema.md         mock_blogs.json 필드 명세
+    ├── prompt-examples.md     Codex 실행 프롬프트 예시
+    └── troubleshooting.md     오류별 해결 가이드
+```
+
+## 기회 점수 산출 기준
+
+| 구성 요소 | 배점 | 기준 |
+|-----------|------|------|
+| 경쟁 강도 | 최대 40점 | 🟢 낮음 40 / 🟡 보통 20 / 🔴 높음 5 |
+| 수요도 | 최대 35점 | 평균 조회수 / 전체 최고 조회수 × 35 |
+| 트렌드 | 최대 25점 | 월별 성장률 비례 (최대 25점) |
 
 ## 한계
 
-- 실제 네이버 검색 API를 사용하지 않습니다. mock data 기반입니다.
-- 경쟁 강도는 입력 키워드들 사이의 상대 비교이며 절대 수치가 아닙니다.
-- 월별 관심도 역시 mock trend 값으로, 실제 검색량이 아닙니다.
+- 실제 네이버 검색 API 미사용 — mock data 전용
+- 경쟁 강도는 입력 키워드 간 상대 비교 (절대 수치 아님)
+- 조회수·좋아요는 가상 수치
 
 ## 다음 확장 아이디어
 
 - 네이버 검색 API 연동으로 실데이터 반영
-- k-skill `naver-blog-research`와 연계해 실시간 크롤링 추가
-- 업종별 기회 점수 가중치 프리셋 추가
+- 키워드 트렌드 히스토리 추적 (날짜별 점수 변화)
+- `k-skill naver-blog-research`와 파이프라인 연결

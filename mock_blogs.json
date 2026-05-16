@@ -1,234 +1,309 @@
 {
   "generated_at": "2025-05-16",
-  "note": "This is mock data for Skillathon demonstration. Not real Naver blog data.",
+  "note": "Mock data for Skillathon demonstration. Not real Naver blog data.",
   "keywords": [
     {
       "keyword": "강남 맛집",
-      "monthly_search_interest": {
-        "2025-01": 72,
-        "2025-02": 76,
-        "2025-03": 82,
-        "2025-04": 88
-      },
+      "monthly_search_interest": [72, 78, 83, 88],
       "blogs": [
         {
           "title": "강남역 근처 숨은 맛집 TOP 5",
           "url": "https://blog.naver.com/mock001/1001",
           "views": 4200,
+          "likes": 312,
+          "comments": 47,
           "date": "2025-04-10",
+          "content_type": "리스트형",
+          "author_post_count": 284,
           "tags": ["강남", "맛집", "강남역", "점심", "회식"]
         },
         {
           "title": "강남 데이트 맛집 추천 모음",
           "url": "https://blog.naver.com/mock002/1002",
           "views": 3100,
+          "likes": 198,
+          "comments": 31,
           "date": "2025-03-22",
-          "tags": ["강남", "데이트", "맛집", "분위기"]
+          "content_type": "후기형",
+          "author_post_count": 92,
+          "tags": ["강남", "데이트", "맛집", "분위기", "저녁"]
         },
         {
-          "title": "강남 맛집 지도 완벽 정리",
+          "title": "강남 맛집 지도 완벽 정리 2025",
           "url": "https://blog.naver.com/mock003/1003",
           "views": 1800,
+          "likes": 87,
+          "comments": 14,
           "date": "2025-02-15",
-          "tags": ["강남", "맛집", "지도", "추천"]
+          "content_type": "정보형",
+          "author_post_count": 531,
+          "tags": ["강남", "맛집", "지도", "추천", "2025"]
         },
         {
           "title": "강남 점심 맛집 직장인 추천",
           "url": "https://blog.naver.com/mock004/1004",
           "views": 950,
+          "likes": 44,
+          "comments": 8,
           "date": "2025-01-30",
-          "tags": ["강남", "점심", "직장인", "한식"]
+          "content_type": "리스트형",
+          "author_post_count": 67,
+          "tags": ["강남", "점심", "직장인", "한식", "회식"]
         },
         {
           "title": "강남 저녁 맛집 예약 꿀팁",
           "url": "https://blog.naver.com/mock005/1005",
           "views": 700,
+          "likes": 29,
+          "comments": 5,
           "date": "2024-12-20",
-          "tags": ["강남", "저녁", "예약", "양식"]
+          "content_type": "정보형",
+          "author_post_count": 38,
+          "tags": ["강남", "저녁", "예약", "양식", "특별한날"]
         }
       ]
     },
     {
       "keyword": "홍대 카페",
-      "monthly_search_interest": {
-        "2025-01": 58,
-        "2025-02": 61,
-        "2025-03": 64,
-        "2025-04": 70
-      },
+      "monthly_search_interest": [58, 62, 67, 70],
       "blogs": [
         {
-          "title": "홍대 감성 카페 인스타 핫플",
+          "title": "홍대 감성 카페 인스타 핫플 2025",
           "url": "https://blog.naver.com/mock006/1006",
           "views": 3800,
+          "likes": 421,
+          "comments": 63,
           "date": "2025-04-05",
-          "tags": ["홍대", "카페", "감성", "인스타"]
+          "content_type": "후기형",
+          "author_post_count": 176,
+          "tags": ["홍대", "카페", "감성", "인스타", "핫플"]
         },
         {
           "title": "홍대 데이트 카페 TOP 10",
           "url": "https://blog.naver.com/mock007/1007",
           "views": 2200,
+          "likes": 154,
+          "comments": 22,
           "date": "2025-03-10",
-          "tags": ["홍대", "카페", "데이트", "분위기"]
+          "content_type": "리스트형",
+          "author_post_count": 243,
+          "tags": ["홍대", "카페", "데이트", "분위기", "주말"]
         },
         {
           "title": "홍대 작업하기 좋은 카페 추천",
           "url": "https://blog.naver.com/mock008/1008",
           "views": 980,
+          "likes": 67,
+          "comments": 11,
           "date": "2025-02-01",
-          "tags": ["홍대", "카페", "작업", "노트북"]
+          "content_type": "정보형",
+          "author_post_count": 89,
+          "tags": ["홍대", "카페", "작업", "노트북", "공부"]
         },
         {
-          "title": "홍대 애완동물 동반 카페",
+          "title": "홍대 애완동물 동반 카페 모음",
           "url": "https://blog.naver.com/mock009/1009",
           "views": 760,
+          "likes": 98,
+          "comments": 17,
           "date": "2025-01-15",
-          "tags": ["홍대", "카페", "반려동물", "강아지"]
+          "content_type": "후기형",
+          "author_post_count": 55,
+          "tags": ["홍대", "카페", "반려동물", "강아지", "펫카페"]
         },
         {
-          "title": "홍대 카페 주차 가능한 곳",
+          "title": "홍대 주차 가능한 카페 리스트",
           "url": "https://blog.naver.com/mock010/1010",
           "views": 420,
+          "likes": 31,
+          "comments": 4,
           "date": "2024-11-20",
-          "tags": ["홍대", "카페", "주차", "넓은"]
+          "content_type": "정보형",
+          "author_post_count": 22,
+          "tags": ["홍대", "카페", "주차", "넓은", "주차장"]
         }
       ]
     },
     {
       "keyword": "성수 브런치",
-      "monthly_search_interest": {
-        "2025-01": 42,
-        "2025-02": 48,
-        "2025-03": 56,
-        "2025-04": 65
-      },
+      "monthly_search_interest": [42, 51, 58, 65],
       "blogs": [
         {
-          "title": "성수동 브런치 카페 주말 추천",
+          "title": "성수동 브런치 카페 주말 코스 추천",
           "url": "https://blog.naver.com/mock011/1011",
           "views": 1600,
+          "likes": 143,
+          "comments": 28,
           "date": "2025-04-12",
-          "tags": ["성수", "브런치", "주말", "카페"]
+          "content_type": "후기형",
+          "author_post_count": 134,
+          "tags": ["성수", "브런치", "주말", "카페", "코스"]
         },
         {
-          "title": "성수 브런치 가성비 맛집",
+          "title": "성수 브런치 가성비 맛집 정리",
           "url": "https://blog.naver.com/mock012/1012",
           "views": 1100,
+          "likes": 88,
+          "comments": 15,
           "date": "2025-03-18",
-          "tags": ["성수", "브런치", "가성비", "에그"]
+          "content_type": "리스트형",
+          "author_post_count": 78,
+          "tags": ["성수", "브런치", "가성비", "에그", "에그베네딕트"]
         },
         {
-          "title": "성수동 힙한 브런치 플레이스",
+          "title": "성수동 힙한 브런치 플레이스 TOP 3",
           "url": "https://blog.naver.com/mock013/1013",
           "views": 870,
+          "likes": 72,
+          "comments": 9,
           "date": "2025-02-28",
-          "tags": ["성수", "브런치", "힙", "트렌디"]
+          "content_type": "리스트형",
+          "author_post_count": 211,
+          "tags": ["성수", "브런치", "힙", "트렌디", "인스타"]
         },
         {
-          "title": "성수 브런치 웨이팅 없는 곳",
+          "title": "성수 브런치 웨이팅 없이 먹는 법",
           "url": "https://blog.naver.com/mock014/1014",
           "views": 650,
+          "likes": 54,
+          "comments": 7,
           "date": "2025-01-20",
-          "tags": ["성수", "브런치", "웨이팅", "빠른"]
+          "content_type": "정보형",
+          "author_post_count": 43,
+          "tags": ["성수", "브런치", "웨이팅", "오픈런", "팁"]
         },
         {
-          "title": "성수 브런치 혼밥 가능한 카페",
+          "title": "성수 혼밥 브런치 1인 카페 추천",
           "url": "https://blog.naver.com/mock015/1015",
           "views": 430,
+          "likes": 37,
+          "comments": 5,
           "date": "2024-12-10",
-          "tags": ["성수", "브런치", "혼밥", "1인"]
+          "content_type": "후기형",
+          "author_post_count": 19,
+          "tags": ["성수", "브런치", "혼밥", "1인", "혼카"]
         }
       ]
     },
     {
       "keyword": "잠실 전시회",
-      "monthly_search_interest": {
-        "2025-01": 34,
-        "2025-02": 39,
-        "2025-03": 46,
-        "2025-04": 59
-      },
+      "monthly_search_interest": [34, 41, 52, 59],
       "blogs": [
         {
-          "title": "잠실 주말 전시회 데이트 코스",
+          "title": "잠실 무료 전시회 추천 2025",
           "url": "https://blog.naver.com/mock016/1016",
-          "views": 1450,
-          "date": "2025-04-14",
-          "tags": ["잠실", "전시회", "데이트", "주말"]
+          "views": 2100,
+          "likes": 187,
+          "comments": 34,
+          "date": "2025-04-08",
+          "content_type": "정보형",
+          "author_post_count": 312,
+          "tags": ["잠실", "전시회", "무료", "2025", "주말"]
         },
         {
-          "title": "잠실 무료 전시회 일정 정리",
+          "title": "잠실 데이트 전시회 코스",
           "url": "https://blog.naver.com/mock017/1017",
-          "views": 980,
-          "date": "2025-03-25",
-          "tags": ["잠실", "전시회", "무료", "일정"]
+          "views": 1450,
+          "likes": 112,
+          "comments": 19,
+          "date": "2025-03-15",
+          "content_type": "후기형",
+          "author_post_count": 88,
+          "tags": ["잠실", "전시회", "데이트", "코스", "문화생활"]
         },
         {
-          "title": "잠실 실내 전시회 추천",
+          "title": "잠실 팝업 스토어 전시 일정",
           "url": "https://blog.naver.com/mock018/1018",
-          "views": 720,
-          "date": "2025-02-26",
-          "tags": ["잠실", "전시회", "실내", "추천"]
+          "views": 890,
+          "likes": 76,
+          "comments": 12,
+          "date": "2025-02-20",
+          "content_type": "정보형",
+          "author_post_count": 154,
+          "tags": ["잠실", "팝업", "전시", "일정", "팝업스토어"]
         },
         {
-          "title": "잠실 전시회 아이와 가볼만한 곳",
+          "title": "잠실 어린이 전시회 아이랑 가볼 곳",
           "url": "https://blog.naver.com/mock019/1019",
-          "views": 610,
-          "date": "2025-01-21",
-          "tags": ["잠실", "전시회", "아이", "가족"]
+          "views": 720,
+          "likes": 63,
+          "comments": 9,
+          "date": "2025-01-25",
+          "content_type": "후기형",
+          "author_post_count": 67,
+          "tags": ["잠실", "전시회", "어린이", "아이", "가족"]
         },
         {
-          "title": "잠실 전시회 예매 팁",
+          "title": "잠실 현대미술 전시 관람 후기",
           "url": "https://blog.naver.com/mock020/1020",
-          "views": 430,
-          "date": "2024-12-18",
-          "tags": ["잠실", "전시회", "예매", "팁"]
+          "views": 410,
+          "likes": 28,
+          "comments": 4,
+          "date": "2024-12-05",
+          "content_type": "후기형",
+          "author_post_count": 31,
+          "tags": ["잠실", "미술", "전시", "현대미술", "갤러리"]
         }
       ]
     },
     {
       "keyword": "망원 소품샵",
-      "monthly_search_interest": {
-        "2025-01": 50,
-        "2025-02": 53,
-        "2025-03": 52,
-        "2025-04": 55
-      },
+      "monthly_search_interest": [50, 52, 54, 55],
       "blogs": [
         {
-          "title": "망원동 감성 소품샵 투어",
+          "title": "망원동 감성 소품샵 투어 코스",
           "url": "https://blog.naver.com/mock021/1021",
           "views": 1250,
-          "date": "2025-04-08",
-          "tags": ["망원", "소품샵", "감성", "투어"]
+          "likes": 134,
+          "comments": 22,
+          "date": "2025-04-14",
+          "content_type": "후기형",
+          "author_post_count": 198,
+          "tags": ["망원", "소품샵", "감성", "투어", "인테리어"]
         },
         {
-          "title": "망원 소품샵 선물 사기 좋은 곳",
+          "title": "망원 빈티지 소품샵 BEST 5",
           "url": "https://blog.naver.com/mock022/1022",
-          "views": 840,
-          "date": "2025-03-16",
-          "tags": ["망원", "소품샵", "선물", "문구"]
+          "views": 980,
+          "likes": 91,
+          "comments": 14,
+          "date": "2025-03-20",
+          "content_type": "리스트형",
+          "author_post_count": 143,
+          "tags": ["망원", "소품샵", "빈티지", "인테리어", "홈데코"]
         },
         {
-          "title": "망원역 근처 소품샵 지도",
+          "title": "망원동 소품샵 선물 쇼핑 추천",
           "url": "https://blog.naver.com/mock023/1023",
-          "views": 690,
-          "date": "2025-02-12",
-          "tags": ["망원", "소품샵", "망원역", "지도"]
+          "views": 760,
+          "likes": 65,
+          "comments": 10,
+          "date": "2025-02-10",
+          "content_type": "정보형",
+          "author_post_count": 77,
+          "tags": ["망원", "소품샵", "선물", "쇼핑", "선물용"]
         },
         {
-          "title": "망원 소품샵 빈티지 아이템 추천",
+          "title": "망원 문구 소품 덕후 추천 가게",
           "url": "https://blog.naver.com/mock024/1024",
-          "views": 510,
-          "date": "2025-01-28",
-          "tags": ["망원", "소품샵", "빈티지", "인테리어"]
+          "views": 540,
+          "likes": 48,
+          "comments": 7,
+          "date": "2025-01-10",
+          "content_type": "후기형",
+          "author_post_count": 56,
+          "tags": ["망원", "문구", "소품", "덕후", "다이어리"]
         },
         {
-          "title": "망원 소품샵 혼자 구경하기",
+          "title": "망원시장 근처 소품샵 지도",
           "url": "https://blog.naver.com/mock025/1025",
-          "views": 360,
-          "date": "2024-12-22",
-          "tags": ["망원", "소품샵", "혼자", "산책"]
+          "views": 390,
+          "likes": 32,
+          "comments": 4,
+          "date": "2024-11-15",
+          "content_type": "정보형",
+          "author_post_count": 24,
+          "tags": ["망원", "망원시장", "소품샵", "지도", "주변"]
         }
       ]
     }
