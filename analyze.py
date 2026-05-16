@@ -3,6 +3,8 @@ import csv
 from collections import Counter
 from datetime import datetime
 
+REPORT_FILES = ("result.md", "opportunity_report.csv")
+
 # ── 데이터 로드 ──────────────────────────────────────────────────────────────
 
 def load_data(path="mock_blogs.json"):
