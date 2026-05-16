@@ -65,6 +65,9 @@ metadata:
 
 ## Workflow
 
+Run the workflow from the repository root so generated files land beside
+`analyze.py`.
+
 ```
 1. mock_blogs.json이 현재 폴더에 있는지 확인
    → 없으면: "mock_blogs.json 파일을 같은 폴더에 넣어주세요" 안내
